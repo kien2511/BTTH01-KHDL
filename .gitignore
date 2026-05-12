@@ -1,0 +1,4 @@
+﻿*.parquet
+*.msi
+*.png
+__pycache__/
