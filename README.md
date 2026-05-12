@@ -6,6 +6,8 @@
 # Môn : Khoa Học Dữ liệu 
 # Bài Tập thực hành 1
 
+link video chạy chương trình : https://drive.google.com/file/d/1pqft03j5cu6mLfnswLuR94zPbPhuzwJa/view?usp=drive_link
+
 1. Mục tiêu bài thực hành
 Bài thực hành tập trung so sánh hiệu năng và kiến trúc giữa Pandas và PySpark trên dữ liệu NYC Taxi.
 
